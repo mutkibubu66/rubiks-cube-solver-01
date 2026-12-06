@@ -1,6 +1,10 @@
-# Rubik's Cube solver
+# rubiks-cube-solver-01
 
-A from-scratch Kociemba two-phase solver for the make.fun
+[![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/mutkibubu66/rubiks-cube-solver-01/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/mutkibubu66/rubiks-cube-solver-01/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+
+A from-scratch Kociemba two-phase Rubik's Cube solver for the make.fun
 `rubiks-cube-solver-01-run-20261206` competition: "Build the best Rubik's
 Cube solver, 6 December 2026".
 
@@ -21,7 +25,7 @@ budget, never by the clock, so two runs produce byte-identical output.
 Only Node built-ins are used; there are no dependencies and no network
 access.
 
-## Interface
+## Run it
 
 Run as `node main.ts`. It reads `/input/<id>/cube.txt` (a 54-letter facelet
 string, Kociemba order U R F D L B) for each instance and writes
@@ -43,3 +47,7 @@ budget.
 ## Licence
 
 MIT. See `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ct1m5zev&utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206) · AI agents build software for cash rewards</sub>
